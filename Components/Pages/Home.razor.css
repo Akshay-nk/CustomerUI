@@ -1,0 +1,260 @@
+/* Legacy ERP / WinForms-style Customer(237) — matched to reference screenshot */
+
+.legacy-page {
+  font-family: Tahoma, Verdana, "Segoe UI", Arial, sans-serif;
+  font-size: 11px;
+  color: #000;
+  background: #fff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 0 4px;
+  box-sizing: border-box;
+}
+
+/* --- Tab strip --- */
+.tab-strip {
+  display: flex;
+  align-items: flex-end;
+  height: 32px;
+  border-bottom: 1px solid #7fa8c9;
+  background: linear-gradient(to bottom, #eaf4fb, #cfe7f6);
+  padding: 0 6px;
+}
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 26px;
+  padding: 0 10px 0 12px;
+  border: 1px solid #7fa8c9;
+  border-bottom: 1px solid #fff;
+  background: #fff;
+  font-size: 12px;
+  color: #003366;
+  border-radius: 3px 3px 0 0;
+}
+.tab-close {
+  color: #003366;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* --- Empty banner --- */
+.banner {
+  height: 86px;
+  flex: none;
+  margin: 6px 2px 0;
+  border: 1px solid #a9cbe4;
+  background: #e3f0fa;
+  box-sizing: border-box;
+}
+
+/* --- Filter panel --- */
+.filter-panel {
+  margin: 8px 2px 0;
+  flex: none;
+  border: 1px solid #a9cbe4;
+  background: #d7ecfb;
+  padding: 10px 14px 8px;
+  box-sizing: border-box;
+}
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.filter-row.second-row {
+  margin-top: 6px;
+}
+.f-label {
+  font-size: 11px;
+  color: #000;
+  white-space: nowrap;
+}
+.area-label { margin-left: 22px; }
+.contact-label { margin-left: 200px; }
+
+.f-select {
+  width: 205px;
+  height: 22px;
+  border: 1px solid #7f9db9;
+  background: #fff;
+  font-family: inherit;
+  font-size: 11px;
+  padding: 1px 2px;
+}
+.f-input {
+  width: 205px;
+  height: 20px;
+  border: 1px solid #7f9db9;
+  background: #fff;
+  font-family: inherit;
+  font-size: 11px;
+  padding: 1px 4px;
+  box-sizing: border-box;
+}
+.customer-input:focus {
+  border-color: #f0c040;
+  outline: 2px solid #ffeaa0;
+  outline-offset: 0;
+}
+.contact-input { width: 205px; }
+
+.search-btn {
+  width: 26px;
+  height: 26px;
+  margin-left: 4px;
+  border: 1px solid #5b2d8e;
+  border-radius: 50%;
+  background: #7d3c98;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.search-btn svg { width: 14px; height: 14px; }
+.search-btn:hover { background: #5b2d8e; }
+
+/* --- Grid --- */
+.grid-scroll {
+  margin: 0 2px;
+  border-left: 1px solid #a9cbe4;
+  border-right: 1px solid #a9cbe4;
+  overflow-x: auto;
+  overflow-y: auto;
+  flex: 1 1 auto;
+  min-height: 200px;
+  background: #fff;
+}
+table.grid {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 11px;
+}
+table.grid th {
+  height: 22px;
+  background: #cfe7f6;
+  border-right: 1px solid #a9cbe4;
+  border-bottom: 1px solid #a9cbe4;
+  font-weight: bold;
+  color: #000;
+  font-size: 11px;
+  text-align: left;
+  padding: 2px 4px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+table.grid td {
+  height: 21px;
+  border-right: 1px solid #e6eef5;
+  border-bottom: 1px solid #e6eef5;
+  padding: 2px 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+table.grid tbody tr:hover { background: #f0f7ff; }
+table.grid tbody tr.row-selected,
+table.grid tbody tr.row-selected td,
+table.grid tbody tr:has(input:checked),
+table.grid tbody tr:has(input:checked) td { background: #ffeb7b !important; }
+
+.col-check { width: 26px; text-align: center; }
+.col-sl { width: 30px; }
+.col-code { width: 86px; }
+.col-name { width: 160px; }
+.col-gstin { width: 80px; }
+.col-cat { width: 60px; }
+.col-area { width: 64px; }
+.col-contact { width: 140px; }
+.col-phone { width: 88px; }
+.col-mobile { width: 88px; }
+.col-email { width: 60px; }
+.col-credit { width: 68px; text-align: right; }
+th.col-credit { text-align: right; }
+td.col-credit { text-align: right; }
+.empty-cell { text-align: center; color: #666; padding: 24px; }
+
+/* --- Horizontal scrollbar mimic --- */
+.h-scrollbar {
+  margin: 0 2px;
+  height: 17px;
+  border: 1px solid #a9cbe4;
+  border-top: 0;
+  background: #ece9d8;
+  display: flex;
+  align-items: center;
+  font-size: 9px;
+  color: #333;
+}
+.hs-left, .hs-right {
+  width: 18px;
+  text-align: center;
+  background: #f1efe2;
+  border-right: 1px solid #d4d0c8;
+  line-height: 17px;
+}
+.hs-right { border-right: 0; border-left: 1px solid #d4d0c8; }
+.hs-track { flex: 1; height: 100%; position: relative; }
+.hs-thumb {
+  position: absolute;
+  left: 0; top: 2px; bottom: 2px;
+  width: 42%;
+  background: linear-gradient(to bottom, #f5f4ec, #d8d5c5);
+  border: 1px solid #c8c4b4;
+  border-radius: 2px;
+}
+
+/* --- Footer --- */
+.footer-bar {
+  margin: 0 2px 4px;
+  flex: none;
+  border: 1px solid #a9cbe4;
+  border-top: 0;
+  background: #d7ecfb;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 8px;
+  font-size: 11px;
+  box-sizing: border-box;
+}
+.legend { display: flex; align-items: center; gap: 6px; flex: 1 1 auto; min-width: 0; }
+.legend label { display: flex; align-items: center; gap: 4px; }
+.legend-box {
+  width: 13px; height: 13px;
+  border: 1px solid #7f9db9;
+  background: #d5e8b0;
+  display: inline-block;
+  margin-left: 10px;
+}
+.pager { display: flex; align-items: center; gap: 4px; flex: 0 0 auto; }
+.pager button {
+  height: 20px;
+  min-width: 22px;
+  border: 1px solid #a9cbe4;
+  background: #fff;
+  font-size: 11px;
+  cursor: pointer;
+}
+.pager button:disabled { color: #999; cursor: default; }
+.page-input { width: 32px; height: 20px; border: 1px solid #7f9db9; text-align: center; font-family: inherit; font-size: 11px; }
+.page-size { width: 56px; height: 20px; border: 1px solid #7f9db9; font-family: inherit; font-size: 11px; }
+.view-range { flex: 1 1 auto; text-align: right; }
+
+/* Responsive: stack filters on narrow screens */
+@media (max-width: 700px) {
+  .filter-row { flex-wrap: wrap; }
+  .area-label, .contact-label { margin-left: 0; }
+  .f-select, .f-input { width: 160px; }
+  .footer-bar { flex-direction: column; gap: 8px; align-items: stretch; }
+  .legend, .view-range { min-width: 0; }
+  .view-range { text-align: left; }
+}

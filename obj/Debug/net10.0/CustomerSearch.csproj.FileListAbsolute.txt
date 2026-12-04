@@ -1,0 +1,103 @@
+D:\MyProjects\bigPage\obj\Debug\net10.0\EmbeddedAttribute.cs
+D:\MyProjects\bigPage\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+D:\MyProjects\bigPage\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\MyProjects\bigPage\obj\Debug\net10.0\CustomerSearch.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProjects\bigPage\obj\Debug\net10.0\CustomerSearch.AssemblyInfoInputs.cache
+D:\MyProjects\bigPage\obj\Debug\net10.0\CustomerSearch.AssemblyInfo.cs
+D:\MyProjects\bigPage\obj\Debug\net10.0\CustomerSearch.csproj.CoreCompileInputs.cache
+D:\MyProjects\bigPage\obj\Debug\net10.0\CustomerSearch.MvcApplicationPartsAssemblyInfo.cache
+D:\MyProjects\bigPage\bin\Debug\net10.0\appsettings.Development.json
+D:\MyProjects\bigPage\bin\Debug\net10.0\appsettings.json
+D:\MyProjects\bigPage\bin\Debug\net10.0\CustomerSearch.staticwebassets.runtime.json
+D:\MyProjects\bigPage\bin\Debug\net10.0\CustomerSearch.staticwebassets.endpoints.json
+D:\MyProjects\bigPage\bin\Debug\net10.0\CustomerSearch.deps.json
+D:\MyProjects\bigPage\bin\Debug\net10.0\CustomerSearch.runtimeconfig.json
+D:\MyProjects\bigPage\bin\Debug\net10.0\CustomerSearch.dll
+D:\MyProjects\bigPage\bin\Debug\net10.0\CustomerSearch.pdb
+D:\MyProjects\bigPage\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\MyProjects\bigPage\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\MyProjects\bigPage\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\MyProjects\bigPage\obj\Debug\net10.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+D:\MyProjects\bigPage\obj\Debug\net10.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+D:\MyProjects\bigPage\obj\Debug\net10.0\scopedcss\Components\Layout\ReconnectModal.razor.rz.scp.css
+D:\MyProjects\bigPage\obj\Debug\net10.0\scopedcss\Components\Pages\Home.razor.rz.scp.css
+D:\MyProjects\bigPage\obj\Debug\net10.0\scopedcss\bundle\CustomerSearch.styles.css
+D:\MyProjects\bigPage\obj\Debug\net10.0\scopedcss\projectbundle\CustomerSearch.bundle.scp.css
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\pztxnplyez-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\3qrbrfj64t-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\hgd9lobowg-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\8g2i0zzogc-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\cxps37fcu1-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\vh8nki4csd-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\uw7mueybw1-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\tx6iloqemb-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\y70p4o8k0w-{0}-ub07r2b239-ub07r2b239.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\e8lbxjkgr3-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\yv4fn8bvmq-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\xuik7vkvo8-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\56eahrd8bs-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\k1tredb4tg-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\t1zwcvixhf-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\boru321v9o-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\xo0myqjy8x-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\wd9n3unt9d-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\sevpacr5g0-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\9eugo8w8bt-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\i5c8ic6dki-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\dgxd5wdvm8-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\d30pty46yf-{0}-06098lyss8-06098lyss8.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\f3zcp5lnr4-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\dvmddun4l3-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\hqv8gy0o13-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\k8blddbvbr-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\9jgt7ro6yc-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\shyilmxv6m-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\n6mvftn0qj-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\8ttu8zdvdc-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\b069vnbbqk-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\xy23k3de2f-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\y7yza66gji-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\fjmn24ba2i-{0}-493y06b0oq-493y06b0oq.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\nob50cv0xn-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\kugzqjcmcy-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\0y6om954l5-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\vuc0vim5ma-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\5oebxwm6pw-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\p1mvoyk4qr-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\r5baztfxfc-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\0nc8rk8xnn-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\ng6n5l0j9e-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\w7ud95i8fi-{0}-abdmv1u4y3-abdmv1u4y3.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\bkigte8qti-{0}-whefm3rrpu-whefm3rrpu.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\1dtq4oqutq-{0}-kyitu4x8cy-kyitu4x8cy.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\staticwebassets.build.json
+D:\MyProjects\bigPage\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\MyProjects\bigPage\obj\Debug\net10.0\staticwebassets.development.json
+D:\MyProjects\bigPage\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\MyProjects\bigPage\obj\Debug\net10.0\swae.build.ex.cache
+D:\MyProjects\bigPage\obj\Debug\net10.0\CustomerSearch.dll
+D:\MyProjects\bigPage\obj\Debug\net10.0\refint\CustomerSearch.dll
+D:\MyProjects\bigPage\obj\Debug\net10.0\CustomerSearch.pdb
+D:\MyProjects\bigPage\obj\Debug\net10.0\CustomerSearch.genruntimeconfig.cache
+D:\MyProjects\bigPage\obj\Debug\net10.0\ref\CustomerSearch.dll
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\j4i9gko80u-{0}-9dj2my5fn6-9dj2my5fn6.gz
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\appsettings.Development.json
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\appsettings.json
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\CustomerSearch.staticwebassets.runtime.json
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\CustomerSearch.staticwebassets.endpoints.json
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\CustomerSearch.exe
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\CustomerSearch.deps.json
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\CustomerSearch.runtimeconfig.json
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\CustomerSearch.dll
+C:\Users\Akshay nk\AppData\Local\Temp\CustomerSearchRun\CustomerSearch.pdb
+D:\MyProjects\bigPage\bin\Debug\net10.0\CustomerSearch.exe
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\tf5wgrtprj-{0}-fxoalymlee-fxoalymlee.gz
+D:\MyProjects\bigPage\obj\Debug\net10.0\compressed\z8yovbu4ng-{0}-fxoalymlee-fxoalymlee.gz
+C:\Users\Akshay nk\AppData\Local\Temp\VerifyBuild\appsettings.Development.json
+C:\Users\Akshay nk\AppData\Local\Temp\VerifyBuild\appsettings.json
+C:\Users\Akshay nk\AppData\Local\Temp\VerifyBuild\CustomerSearch.staticwebassets.runtime.json
+C:\Users\Akshay nk\AppData\Local\Temp\VerifyBuild\CustomerSearch.staticwebassets.endpoints.json
+C:\Users\Akshay nk\AppData\Local\Temp\VerifyBuild\CustomerSearch.deps.json
+C:\Users\Akshay nk\AppData\Local\Temp\VerifyBuild\CustomerSearch.runtimeconfig.json
+C:\Users\Akshay nk\AppData\Local\Temp\VerifyBuild\CustomerSearch.dll
+C:\Users\Akshay nk\AppData\Local\Temp\VerifyBuild\CustomerSearch.pdb

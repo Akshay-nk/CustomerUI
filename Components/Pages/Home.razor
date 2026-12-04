@@ -1,0 +1,281 @@
+@page "/"
+
+<PageTitle>Customer(237)</PageTitle>
+
+<main class="legacy-page">
+    <div class="tab-strip">
+        <div class="tab active">
+            <span class="tab-text">Customer(237)</span>
+            <span class="tab-close" title="Close">×</span>
+        </div>
+    </div>
+
+    <div class="banner" aria-hidden="true"></div>
+
+    <div class="filter-panel">
+        <div class="filter-row">
+            <label class="f-label" for="category">Category</label>
+            <select id="category" class="f-select" @bind="category" @bind:after="ResetPage">
+                <option value="">--All--</option>
+                @foreach (var value in Categories)
+                {
+                    <option value="@value">@value</option>
+                }
+            </select>
+
+            <label class="f-label area-label" for="area">Area</label>
+            <select id="area" class="f-select" @bind="area" @bind:after="ResetPage">
+                <option value="">--All--</option>
+                @foreach (var value in Areas)
+                {
+                    <option value="@value">@value</option>
+                }
+            </select>
+        </div>
+
+        <div class="filter-row second-row">
+            <label class="f-label" for="customer">Customer</label>
+            <input id="customer" class="f-input customer-input" type="text"
+                   @bind="customerQuery" @bind:event="oninput" @bind:after="ResetPage" />
+
+            <label class="f-label contact-label" for="contact">Contact Person</label>
+            <input id="contact" class="f-input contact-input" type="text"
+                   @bind="contactQuery" @bind:event="oninput" @bind:after="ResetPage" />
+            <button class="search-btn" type="button" aria-label="Search" @onclick="ResetPage">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#fff" stroke-width="2.4"></circle>
+                    <path d="M15.3 15.3 20 20" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="grid-scroll">
+        <table class="grid">
+            <thead>
+                <tr>
+                    <th class="col-check"></th>
+                    <th class="col-sl">Sl No</th>
+                    <th class="col-code">Code</th>
+                    <th class="col-name">Name</th>
+                    <th class="col-gstin">GSTIN</th>
+                    <th class="col-cat">Category</th>
+                    <th class="col-area">Area</th>
+                    <th class="col-contact">Contact Person</th>
+                    <th class="col-phone">Phone</th>
+                    <th class="col-mobile">Mobile</th>
+                    <th class="col-email">Email</th>
+                    <th class="col-credit">Credit Limit</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (VisibleCustomers.Count == 0)
+                {
+                    <tr><td colspan="12" class="empty-cell">No records found</td></tr>
+                }
+                else
+                {
+                    @foreach (var c in VisibleCustomers)
+                    {
+                        <tr class="@(c.IsSelected ? "row-selected" : "")">
+                            <td class="col-check"><input type="checkbox" @bind="c.IsSelected" /></td>
+                            <td class="col-sl">@c.Number</td>
+                            <td class="col-code">@c.Code</td>
+                            <td class="col-name" title="@c.Name">@c.Name</td>
+                            <td class="col-gstin">@c.Gstin</td>
+                            <td class="col-cat">@c.Category</td>
+                            <td class="col-area">@c.Area</td>
+                            <td class="col-contact">@c.Contact</td>
+                            <td class="col-phone">@c.Phone</td>
+                            <td class="col-mobile">@c.Mobile</td>
+                            <td class="col-email">@c.Email</td>
+                            <td class="col-credit">@c.CreditLimit.ToString("0.00")</td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="h-scrollbar" aria-hidden="true">
+        <span class="hs-left">◄</span>
+        <span class="hs-track"><span class="hs-thumb"></span></span>
+        <span class="hs-right">►</span>
+    </div>
+
+    <div class="footer-bar">
+        <div class="legend">
+            <label><input type="checkbox" /> Authorized</label>
+            <span class="legend-box" aria-hidden="true"></span>
+            <span>Not Authorized</span>
+        </div>
+        <div class="pager">
+            <button type="button" @onclick="FirstPage" disabled="@(currentPage <= 1)" title="First">|◄</button>
+            <button type="button" @onclick="PreviousPage" disabled="@(currentPage <= 1)" title="Previous">◄</button>
+            <span>Page</span>
+            <input class="page-input" value="@currentPage" @onchange="OnPageInput" />
+            <span>of @TotalPages</span>
+            <button type="button" @onclick="NextPage" disabled="@(currentPage >= TotalPages)" title="Next">►</button>
+            <button type="button" @onclick="LastPage" disabled="@(currentPage >= TotalPages)" title="Last">►|</button>
+            <select class="page-size" @bind="PageSize" @bind:after="ResetPage">
+                <option value="10">10</option>
+                <option value="20">20</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
+            </select>
+        </div>
+        <div class="view-range">
+            @if (FilteredCustomers.Count == 0)
+            {
+                <span>View 0 of 0</span>
+            }
+            else
+            {
+                <span>View @((currentPage - 1) * PageSize + 1) - @Math.Min(currentPage * PageSize, FilteredCustomers.Count) of @FilteredCustomers.Count.ToString("N0")</span>
+            }
+        </div>
+    </div>
+</main>
+
+@code {
+    private static readonly string[] Categories = ["Dealers", "Dealers", "Dealers", "Dealers"];
+    private static readonly string[] Areas = ["KOTTAYAM", "KOTTAYAM", "KOTTAYAM", "KOTTAYAM", "KOTTAYAM", "KOTTAYAM", "KOTTAYAM", "KOTTAYAM"];
+
+    private readonly List<Customer> customers = CreateCustomers();
+    private string category = "";
+    private string area = "";
+    private string customerQuery = "";
+    private string contactQuery = "";
+    private int currentPage = 1;
+    private int PageSize { get; set; } = 20;
+
+    private List<Customer> FilteredCustomers => customers
+        .Where(c => string.IsNullOrWhiteSpace(category) || c.Category.Equals(category, StringComparison.OrdinalIgnoreCase))
+        .Where(c => string.IsNullOrWhiteSpace(area) || c.Area.Equals(area, StringComparison.OrdinalIgnoreCase))
+        .Where(c => string.IsNullOrWhiteSpace(customerQuery) || c.Name.Contains(customerQuery.Trim(), StringComparison.OrdinalIgnoreCase) || c.Code.Contains(customerQuery.Trim(), StringComparison.OrdinalIgnoreCase))
+        .Where(c => string.IsNullOrWhiteSpace(contactQuery) || c.Contact.Contains(contactQuery.Trim(), StringComparison.OrdinalIgnoreCase))
+        .ToList();
+
+    private int TotalPages => Math.Max(1, (int)Math.Ceiling(FilteredCustomers.Count / (double)PageSize));
+
+    private List<Customer> VisibleCustomers => FilteredCustomers
+        .Skip((currentPage - 1) * PageSize)
+        .Take(PageSize)
+        .ToList();
+
+    private static List<Customer> CreateCustomers()
+    {
+        // Exact rows visible in the reference screenshot (Sl No 12-20)
+        var exact = new Dictionary<int, (string Name, string Gstin, string Contact, string Phone, string Mobile)>
+        {
+            [12] = ("AYURSIDHA AYURVEDICS, PAMPADY DEALER", "", "MONCY THOMAS", "9898598596", "9898598596"),
+            [13] = ("BHARATH AYURVEDICS CENTRE DEALER", "", "DR. K S RAVISANKAR", "9847233433", "9847233433"),
+            [14] = ("BIPHA AYURSCIENCE (P) LTD PUTHANANGADY", "", "Kurian", "04812563797", "9746473737"),
+            [15] = ("BIPHA DRUG LEBORATERIES PVT LTD Y", "", "BIPHA DRUG LEBORATERIES", "04812564447", ""),
+            [16] = ("BIPHA VAIDYASALA", "", "SREENI DR", "04812565884", ""),
+            [17] = ("CARITAS AYURVEDIC PHAR. & RES CENTRE TF", "32AAATC879N1Z5", "DR DWARAI SWAMI RAMAKRISHNAN", "04812790460", ""),
+            [18] = ("CHAITHANYA AYURVEDA HOSPITAL", "", "DR.DOMINIC THOMAS", "944727323", ""),
+            [19] = ("CHIRAYU AYURVEDIC SPECIALITY CLINIC, DEA", "", "Dr.Ramakrishnan duraswamy", "9447474095", "9447474095"),
+            [20] = ("DHWANI AYURVEDA CLINIC", "", "DR.MURALE EKRISHNAN K N", "9400470818", ""),
+        };
+
+        var names = new[]
+        {
+            "AYURSIDHA AYURVEDICS, PAMPADY DEALER",
+            "BHARATH AYURVEDICS CENTRE DEALER",
+            "BIPHA AYURSCIENCE (P) LTD PUTHANANGADY",
+            "BIPHA DRUG LEBORATERIES PVT LTD Y",
+            "BIPHA VAIDYASALA",
+            "CARITAS AYURVEDIC PHAR. & RES CENTRE TF",
+            "CHAITHANYA AYURVEDA HOSPITAL",
+            "CHIRAYU AYURVEDIC SPECIALITY CLINIC, DEA",
+            "DHWANI AYURVEDA CLINIC",
+            "GREEN LEAF AYURVEDA MEDICALS",
+            "HERITAGE AYURVEDIC CENTRE",
+            "LOTUS CARE PHARMACY",
+            "NATURAL REMEDIES KOTTAYAM",
+            "SERENE LIFE AYURVEDA HOSPITAL",
+            "SUNRISE AYURVEDIC STORE",
+            "CEDAR FAMILY CLINIC",
+            "HARMONY HEALTH HOUSE",
+            "WELLSPRING DISTRIBUTORS",
+            "EVERGREEN MEDICAL CENTRE",
+            "BLUEBIRD PHARMACY"
+        };
+        var contacts = new[]
+        {
+            "MONCY THOMAS", "DR. K S RAVISANKAR", "Kurian", "BIPHA DRUG LEBORATERIES",
+            "SREENI DR", "DR DWARAI SWAMI RAMAKRISHNAN", "DR.DOMINIC THOMAS",
+            "Dr.Ramakrishnan duraswamy", "DR.MURALE EKRISHNAN K N",
+            "Anita Joseph", "Arun Nair", "Devika Menon", "Hari Krishnan"
+        };
+
+        return Enumerable.Range(1, 1995).Select(number =>
+        {
+            if (exact.TryGetValue(number, out var e))
+            {
+                return new Customer
+                {
+                    Number = number,
+                    Code = $"CUST{number:000000}",
+                    Name = e.Name,
+                    Gstin = e.Gstin,
+                    Category = "Dealers",
+                    Area = "KOTTAYAM",
+                    Contact = e.Contact,
+                    Phone = e.Phone,
+                    Mobile = e.Mobile,
+                    Email = "",
+                    CreditLimit = 0m,
+                    IsSelected = number == 18
+                };
+            }
+
+            var name = names[(number - 1) % names.Length];
+            var contact = contacts[(number * 7 - 1) % contacts.Length];
+            var phone = $"9{840000000 + number * 137 % 10000000:0000000}";
+            return new Customer
+            {
+                Number = number,
+                Code = $"CUST{number:000000}",
+                Name = name,
+                Gstin = "",
+                Category = "Dealers",
+                Area = "KOTTAYAM",
+                Contact = contact,
+                Phone = phone,
+                Mobile = phone,
+                Email = "",
+                CreditLimit = 0m,
+                IsSelected = false
+            };
+        }).ToList();
+    }
+
+    private void ResetPage() => currentPage = 1;
+    private void FirstPage() => currentPage = 1;
+    private void PreviousPage() => currentPage = Math.Max(1, currentPage - 1);
+    private void NextPage() => currentPage = Math.Min(TotalPages, currentPage + 1);
+    private void LastPage() => currentPage = TotalPages;
+    private void OnPageInput(ChangeEventArgs e)
+    {
+        if (int.TryParse(e.Value?.ToString(), out var p))
+            currentPage = Math.Clamp(p, 1, TotalPages);
+    }
+
+    private sealed class Customer
+    {
+        public int Number { get; init; }
+        public string Code { get; init; } = "";
+        public string Name { get; init; } = "";
+        public string Gstin { get; init; } = "";
+        public string Category { get; init; } = "";
+        public string Area { get; init; } = "";
+        public string Contact { get; init; } = "";
+        public string Phone { get; init; } = "";
+        public string Mobile { get; init; } = "";
+        public string Email { get; init; } = "";
+        public decimal CreditLimit { get; init; }
+        public bool IsSelected { get; set; }
+    }
+}
